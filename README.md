@@ -63,10 +63,8 @@ The process exits when the time series store is not usable — missing `TS_*` va
 ## Run in background
 
 ```bash
-# Build the executable
-mkdir -p tmp && go build -o ./tmp/main ./src
-
-cd ~/poc-raspi-dht-sensor && nohup ./tmp/main > output.log 2>&1 &
+mkdir -p tmp && go build -o ./tmp/main ./src # Build the executable
+nohup ./tmp/main > output.log 2>&1 &
 ```
 
 ## Run on OS start
